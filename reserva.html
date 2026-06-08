@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-   <meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>El Delicioso</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="estilos.css">
-    <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 </head>
+
 <body>
 
-     <header class="bg-white shadow-sm sticky-top"> <!--header xd-->
+    <header class="bg-white shadow-sm sticky-top"> <!--header xd-->
         <nav class="navbar navbar-expand-lg navbar-dark navbar-video"> <!--menu de navegacion-->
             <video autoplay muted loop playsinline class="nav-video">
                 <source src="sources/videos/fondo_pagina.mp4" type="video/mp4">
@@ -49,232 +50,209 @@
     </header>
 
 
-<div class="container mt-5">
+    <div class="container mt-5"> <!--Formumlario-->
 
-    <div class="row align-items-center">
+        <div class="row align-items-center">
 
-        <div class="col-lg-6">
+            <div class="col-lg-6">
 
-            <div class="card">
-                <div class="card-header reserva-header">
-                    <h2 class="reserva-title">Reserva tu Mesa</h2>
-                    <p class="reserva-subtitle">
-                    Vive una experiencia gastronómica única en El Delicioso.
-                    </p>
+                <div class="card">
+                    <div class="card-header reserva-header">
+                        <h2 class="reserva-title">Reserva tu Mesa</h2>
+                        <p class="reserva-subtitle">
+                            Vive una experiencia gastronómica única en El Delicioso.
+                        </p>
+                    </div>
+
+                    <div class="card-body">
+
+                        <form id="formulario">
+
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    <i class="bi bi-person-vcard-fill me-2"></i>
+                                    Carnet de Identidad
+                                </label>
+                                <input type="text" id="ci" class="form-control" placeholder="Ejemplo: 456789" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    <i class="bi bi-person-fill me-2"></i>
+                                    Nombre del Cliente
+                                </label>
+                                <input type="text" id="nombre" class="form-control" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    <i class="bi bi-envelope-fill me-2"></i>
+                                    Correo Electrónico
+                                </label>
+                                <input type="text" id="correo" class="form-control"
+                                    placeholder="Ejemplo: pedro@gmail.com" required>
+                            </div>
+
+                            <div class="row">
+
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">
+                                        <i class="bi bi-calendar-event me-2"></i>
+                                        Fecha
+                                    </label>
+                                    <input type="date" id="fecha" class="form-control" required>
+                                </div>
+
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">
+                                        <i class="bi bi-clock-fill me-2"></i>
+                                        Hora
+                                    </label>
+                                    <input type="time" id="hora" class="form-control" min="12:00" max="20:00" required>
+                                </div>
+
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    <i class="bi bi-people-fill me-2"></i>
+                                    Cantidad de Personas
+                                </label>
+                                <input type="number" id="personas" class="form-control" min="1" max="20"
+                                    placeholder="Ingrese la cantidad de personas" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label">
+                                    <i class="bi bi-fork-knife"></i>
+                                    Tipo de Mesa
+                                </label>
+
+                                <select id="mesa" class="form-select" required>
+                                    <option value="" selected disabled>
+                                        Seleccione una mesa
+                                    </option>
+
+                                    <option value="premium">Mesa Premium</option>
+
+                                    <option value="vip">Mesa VIP</option>
+
+                                    <option value="comun">Mesa Común</option>
+
+                                </select>
+                            </div>
+
+
+
+                            <button type="submit" class="btn reserva-btn">
+                                Reservar Mesa
+                            </button>
+                        </form>
+
+                        <div id="resultado" class="mt-3"></div>
+
+                    </div>
                 </div>
+            </div>
 
-        <div class="card-body">
+            <div class="col-lg-6 text-center">
 
-            <form id="formulario">
-
-                <div class="mb-3">
-                    <label class="form-label">
-    <i class="bi bi-person-vcard-fill me-2"></i>
-    Carnet de Identidad
-</label>
-                    <input type="text"
-       id="ci"
-       class="form-control"
-       placeholder="Ejemplo: 456789"
-       required>
-                </div>
-
-                <div class="mb-3">
-                    <label class="form-label">
-    <i class="bi bi-person-fill me-2"></i>
-    Nombre del Cliente
-</label>
-                    <input type="text"
-       id="nombre"
-       class="form-control"
-       required>
-                </div>
-
-                <div class="mb-3">
-                   <label class="form-label">
-    <i class="bi bi-envelope-fill me-2"></i>
-    Correo Electrónico
-</label>
-                    <input type="text"
-       id="correo"
-       class="form-control"
-       placeholder="Ejemplo: pedro@gmail.com"
-       required>
-                </div>
-
-                <div class="row">
-
-    <div class="col-md-6 mb-3">
-    <label class="form-label">
-    <i class="bi bi-calendar-event me-2"></i>
-    Fecha
-</label>
-    <input type="date"
-           id="fecha"
-           class="form-control"
-           required>
-</div>
-
-    <div class="col-md-6 mb-3">
-    <label class="form-label">
-    <i class="bi bi-clock-fill me-2"></i>
-    Hora
-</label>
-    <input type="time"
-       id="hora"
-       class="form-control"
-       min="12:00"
-       max="20:00"
-       required>
-</div>
-
-</div>
-
-<div class="mb-3">
-    <label class="form-label">
-    <i class="bi bi-people-fill me-2"></i>
-    Cantidad de Personas
-</label>
-    <input type="number"
-       id="personas"
-       class="form-control"
-       min="1"
-       max="20"
-       placeholder="Ingrese la cantidad de personas"
-       required>
-</div>
-
-                <div class="mb-3">
-                    <label class="form-label">
-   <i class="bi bi-fork-knife"></i>
-    Tipo de Mesa
-</label>
-
-                    <select id="mesa" class="form-select" required>
-    <option value="" selected disabled>
-        Seleccione una mesa
-    </option>
-
-    <option value="premium">Mesa Premium</option>
-
-    <option value="vip">Mesa VIP</option>
-
-    <option value="comun">Mesa Común</option>
-
-</select>
-                </div>
-
-                
-
-                <button type="submit" class="btn reserva-btn">
-                    Reservar Mesa
-                </button>
-            </form>
-
-            <div id="resultado" class="mt-3"></div>
+                <img src="sources/imagenes/reserva.jpg" class="img-fluid rounded-4 reserva-img">
 
             </div>
-        </div>
-    </div>
-
-    <div class="col-lg-6 text-center">
-
-            <img src="sources/imagenes/reserva.jpg"
-                 class="img-fluid rounded-4 reserva-img">
 
         </div>
 
     </div>
 
-</div>
+
+    <script>
+
+        document.getElementById("formulario").addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+            let ci = document.getElementById("ci").value;
+            let nombre = document.getElementById("nombre").value;
+            let correo = document.getElementById("correo").value;
 
 
-<script>
 
-document.getElementById("formulario").addEventListener("submit", function(e){
+            let regCI = /^[0-9]+$/;
+            let regNombre = /^[A-Za-zÁÉÍÓÚáéíóúÑñ ]+$/;
+            let regCorreo = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
-    e.preventDefault();
+            let mensaje = "";
+            let valido = true;
 
-    let ci = document.getElementById("ci").value;
-    let nombre = document.getElementById("nombre").value;
-    let correo = document.getElementById("correo").value;
+            if (regCI.test(ci))
+                mensaje += "✔️ Carnet válido<br>";
+            else {
+                mensaje += "✘ Carnet inválido<br>";
+                valido = false;
+            }
 
-    
+            if (regNombre.test(nombre))
+                mensaje += "✔️ Nombre válido<br>";
+            else {
+                mensaje += "✘ Nombre inválido<br>";
+                valido = false;
+            }
 
-    let regCI = /^[0-9]+$/;
-    let regNombre = /^[A-Za-zÁÉÍÓÚáéíóúÑñ ]+$/;
-    let regCorreo = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            if (regCorreo.test(correo))
+                mensaje += "✔️ Correo válido<br>";
+            else {
+                mensaje += "✘ Correo inválido<br>";
+                valido = false;
+            }
 
-    let mensaje = "";
-    let valido = true;
+            let fechaSeleccionada =
+                new Date(document.getElementById("fecha").value);
 
-    if(regCI.test(ci))
-        mensaje += "✔️ Carnet válido<br>";
-    else{
-        mensaje += "✘ Carnet inválido<br>";
-        valido = false;
-    }
+            let manana = new Date();
+            manana.setHours(0, 0, 0, 0);
+            manana.setDate(manana.getDate() + 1);
 
-    if(regNombre.test(nombre))
-        mensaje += "✔️ Nombre válido<br>";
-    else{
-        mensaje += "✘ Nombre inválido<br>";
-        valido = false;
-    }
+            if (fechaSeleccionada < manana) {
+                mensaje += "✘ La reserva debe ser al menos para mañana<br>";
+                valido = false;
+            }
 
-    if(regCorreo.test(correo))
-        mensaje += "✔️ Correo válido<br>";
-    else{
-        mensaje += "✘ Correo inválido<br>";
-        valido = false;
-    }
+            if (valido) {
 
-    let fechaSeleccionada =
-    new Date(document.getElementById("fecha").value);
+                let reserva = {
+                    ci: ci,
+                    nombre: nombre,
+                    correo: correo,
+                    fecha: document.getElementById("fecha").value,
+                    hora: document.getElementById("hora").value,
+                    personas: document.getElementById("personas").value,
+                    mesa: document.getElementById("mesa").value
+                };
 
-let manana = new Date();
-manana.setHours(0,0,0,0);
-manana.setDate(manana.getDate() + 1);
+                console.log(reserva);
 
-if(fechaSeleccionada < manana){
-    mensaje += "✘ La reserva debe ser al menos para mañana<br>";
-    valido = false;
-}
+                let reservas =
+                    JSON.parse(localStorage.getItem("reservas")) || [];
 
-    if(valido){
+                reservas.push(reserva);
 
-        let reserva = {
-            ci: ci,
-            nombre: nombre,
-            correo: correo,
-            fecha: document.getElementById("fecha").value,
-            hora: document.getElementById("hora").value,
-            personas: document.getElementById("personas").value,
-            mesa: document.getElementById("mesa").value
-        };
+                localStorage.setItem(
+                    "reservas",
+                    JSON.stringify(reservas)
+                );
 
-        console.log(reserva);
+                mensaje += "<br>🎉 Reserva almacenada correctamente";
+            }
 
-        let reservas =
-            JSON.parse(localStorage.getItem("reservas")) || [];
-
-        reservas.push(reserva);
-
-        localStorage.setItem(
-            "reservas",
-            JSON.stringify(reservas)
-        );
-
-        mensaje += "<br>🎉 Reserva almacenada correctamente";
-    }
-
-    document.getElementById("resultado").innerHTML = mensaje;
-});
+            document.getElementById("resultado").innerHTML = mensaje;
+        });
 
 
-</script>
+    </script>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
+
 </html>

@@ -1,14 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>El Delicioso</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="estilos.css">
-    <link rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 </head>
+
 <body>
     <header class="bg-white shadow-sm sticky-top"> <!--header xd-->
         <nav class="navbar navbar-expand-lg navbar-dark navbar-video"> <!--menu de navegacion-->
@@ -39,7 +40,7 @@
                             <a class="nav-link" href="reserva.html">Reservas</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#contacto">Contáctanos</a>
+                            <a class="nav-link" href="#contactanos">Contáctanos</a>
                         </li>
                     </ul>
                 </div>
@@ -47,111 +48,180 @@
         </nav>
     </header>
 
-<section id="inicio" class="hero-section"> <!--inicio-->
-    <div class="container py-5">
+    <section id="inicio" class="hero-section"> <!--inicio-->
+        <div class="container py-5">
 
-        <div class="hero-box">
+            <div class="hero-box">
 
-            <div class="row align-items-center"> 
+                <div class="row align-items-center">
 
-                <div class="col-lg-6 text-center"> <!--izquierda-->
-                    <h1 class="display-4 fw-bold mb-4">
-                        Visita el<span style="color: #FFD700;"> Mejor Restaurante</span> de la ciudad de La Paz
-                    </h1>
-                    <p class="lead mb-4 opacity-90">
-                        En este restaurante, cada plato es preparada con pasión...
-                    </p>
+                    <div class="col-lg-6 text-center"> <!--izquierda-->
+                        <h1 class="display-4 fw-bold mb-4">
+                            Visita el<span style="color: #FFD700;"> Mejor Restaurante</span> de la ciudad de La Paz
+                        </h1>
+                        <p class="lead mb-4 opacity-90">
+                            En este restaurante, cada plato es preparada con pasión...
+                        </p>
 
-                    <div class="d-grid gap-3 d-sm-flex justify-content-center">
-                        <a href="#menu" class="btn btn-warning btn-lg px-5 fw-bold">
-                            Ver Menú
-                        </a>
-                        <a href="reserva.html" class="btn btn-outline-light btn-lg px-5">
-                            Reservar Mesa
-                        </a>
+                        <div class="d-grid gap-3 d-sm-flex justify-content-center">
+                            <a href="#menu" class="btn btn-warning btn-lg px-5 fw-bold">
+                                Ver Menú
+                            </a>
+                            <a href="reserva.html" class="btn btn-outline-light btn-lg px-5">
+                                Reservar Mesa
+                            </a>
+                        </div>
+
+                        <div class="row mt-5 justify-content-center text-center">
+                            <div class="h1 fw-bold">3<i class="bi bi-star-fill estrella"></i></div>
+                            <div class="h1 fw-bold">Michelin</div>
+                        </div>
+
                     </div>
 
-                    <div class="row mt-5 justify-content-center text-center">   
-                             <div class="h1 fw-bold">3<i class="bi bi-star-fill estrella"></i></div>                   
-                             <div class="h1 fw-bold">Michelin</div> 
-                    </div>   
-                 
-                </div>
-
-                <div class="col-lg-6"> <!--imagen/derecha-->
-                    <div class="bg-white rounded-3 p-4 shadow-lg">
-                        <div class="ratio ratio-1x1">
-                            <div class="bg-light d-flex align-items-center justify-content-center">
-                                <img src="sources/imagenes/restaurante.jpg" style="height: 100%; width: 100%" class="hero_img">
+                    <div class="col-lg-6"> <!--imagen/derecha-->
+                        <div class="bg-white rounded-3 p-4 shadow-lg">
+                            <div class="ratio ratio-1x1">
+                                <div class="bg-light d-flex align-items-center justify-content-center">
+                                    <img src="sources/imagenes/restaurante.jpg" style="height: 100%; width: 100%"
+                                        class="hero_img">
+                                </div>
                             </div>
                         </div>
                     </div>
+
                 </div>
 
             </div>
-            
         </div>
-    </div>
-</section>
+    </section>
 
-<section id="menu" class="menu-section"> <!--menu-->
+    <section id="menu" class="menu-section"> <!--menu-->
 
-    <div class="container">
+        <div class="container">
 
-        <div class="row align-items-center"> 
-            <div class="col-lg-8"> <!--derecha-->
-                <h2 class="menu-title">MENÚ</h2>
-                <p class="menu-text">
-                    La mejor comida preparada por los mejores chefs.
-                    Ofrecemos una gran variedad de platos tanto típicos de la región
-                    como extranjeros con los mejores precios por la mejor calidad.
-                </p>
+            <div class="row align-items-center">
+                <div class="col-lg-8"> <!--derecha-->
+                    <h2 class="menu-title">MENÚ</h2>
+                    <p class="menu-text">
+                        La mejor comida preparada por los mejores chefs.
+                        Ofrecemos una gran variedad de platos tanto típicos de la región
+                        como extranjeros con los mejores precios por la mejor calidad.
+                    </p>
+                </div>
+
+                <div class="col-lg-4 text-center text-lg-end"> <!--izquierda/Boton del menu-->
+                    <a href="sources/menu.pdf" target="_blank" class="btn btn-menu">
+                        Ver Menú Completo
+                    </a>
+                </div>
             </div>
-
-            <div class="col-lg-4 text-center text-lg-end"> <!--izquierda/Boton del menu-->
-                <a href="sources/menu.pdf" target="_blank" class="btn btn-menu">
-                    Ver Menú Completo
-                </a>
-            </div>
-        </div>
-    </div>
-
-</section>
-
-<section id="nosotros" class="about-section"> <!--nosotros-->
-    <div class="section-divider"></div>
-
-    <div class="container">
-
-        <h2 class="section-title text-center">
-            NOSOTROS
-        </h2>
-
-        <div class="row align-items-center mt-5"> 
-
-            <div class="col-lg-6 text-center mb-4 mb-lg-0"> <!--izquierda/imagen-->
-                <img src="sources/imagenes/Personal.png" class="about-image">
-            </div>
-
-            <div class="col-lg-6"> <!--derecha-->
-                <h3 class="about-subtitle">
-                    El Delicioso
-                </h3>
-                <p class="about-text">
-                    Llevamos más de 15 años sirviendo al cliente como si fuese un rey.
-                    Inspirados por nuestro chef principal Gordon Ramsay, damos el mejor
-                    servicio del mundo. Ni los bloqueos bloquearán nuestro gran sabor.
-                </p>
-            </div>
-
         </div>
 
-    </div>
+    </section>
 
-</section>
+    <section id="nosotros" class="about-section"> <!--nosotros-->
+        <div class="section-divider"></div>
+
+        <div class="container">
+
+            <h2 class="section-title text-center">
+                NOSOTROS
+            </h2>
+
+            <div class="row align-items-center mt-5">
+
+                <div class="col-lg-6 text-center mb-4 mb-lg-0"> <!--izquierda/imagen-->
+                    <img src="sources/imagenes/Personal.png" class="about-image">
+                </div>
+
+                <div class="col-lg-6"> <!--derecha-->
+                    <h3 class="about-subtitle">
+                        El Delicioso
+                    </h3>
+                    <p class="about-text">
+                        Llevamos más de 15 años sirviendo al cliente como si fuese un rey.
+                        Inspirados por nuestro chef principal Gordon Ramsay, damos el mejor
+                        servicio del mundo. Ni los bloqueos bloquearán nuestro gran sabor.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer mt-5"> <!--Footer-->
+        <section id="contactanos" class="hero-section"> 
+            <div class="container py-5">
+                <div class="row">
+
+                    <div class="col-lg-4 mb-4">
+                        <h3 class="footer-logo">
+                            <i class="bi bi-fork-knife"></i>
+                            El Delicioso
+                        </h3>
+                        <p>
+                            Más de 15 años ofreciendo experiencias gastronómicas
+                            únicas con ingredientes de la más alta calidad.
+                        </p>
+                    </div>
+
+                    <div class="col-lg-4 mb-4">
+                        <h4>Horario</h4>
+                        <p>
+                            Todos los días<br>
+                            12:00 - 20:00 
+                        </p>
+                    </div>
+
+                    <div class="col-lg-4 mb-4">
+                        <h4>Contáctanos</h4>
+                        <p>
+                            <i class="bi bi-geo-alt-fill"></i>
+                            La Paz, Bolivia<br>
+                            Av. Siempreviva #742
+                        </p>
+                        <p>
+                            <i class="bi bi-telephone-fill"></i>
+                            +591 70000000
+                        </p>
+                        <p>
+                            <i class="bi bi-envelope-fill"></i>
+                            eldelicioso@gmail.com
+                        </p>
+
+                        <div class="footer-social">
+                            <a href="#">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="#">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                            <a href="#">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                    
+                </div>
+
+                <hr>
+
+                <div class="text-center footer-copy">
+                    © 2026 El Delicioso | Todos los derechos reservados
+                </div>
+
+            </div>
 
 
+
+        </section>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
